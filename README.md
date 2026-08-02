@@ -40,10 +40,13 @@
 ## 🚀 Portfolio
 
 <p align="center">
-Coming Soon... Stay tuned for something awesome 🎉
+
+[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-0A66C2?style=for-the-badge)](https://mith9n.netlify.app/)
+
 </p>
 
 ---
+
 
 <p align="center">
  Thanks for visiting my profile! Let’s build something amazing together 🚀
